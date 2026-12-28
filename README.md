@@ -71,7 +71,6 @@ Krishna-416 — GitHub Profile
 
 
 ---
-
 If you want this README to include **exact function names, menu items, GST/discount logic, or sample output**, open [mainfile.py](https://github.com/Krishna-416/Python-Project/blob/main/mainfile.py) in your browser and ask me to update it!
 
-<FollowUp label="Want me to add a short GitHub repository description and topi
+<FollowUp label="Want me to add a short GitHub repository description and topics too?" query="Suggest a short GitHub About description and relevant topic tags for my Restaurant Billing System Python repository."/>
